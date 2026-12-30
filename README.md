@@ -6,3 +6,4 @@ To install it, you need an application called Python 3.12 and follow the steps b
 4. Wait until it’s finished and click any button when it’s done.
 5. Once finished, you have successfully installed the SA Launcher.
 !!: IF THERE IS NO SA LAUNCHER APP, LOOK FOR A FOLDER CALLED DISCT, THEN CLICK THAT FOLDER, AND THE SA LAUNCHER WILL BE THERE.
+samp launcher by serana/Qezma
